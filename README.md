@@ -17,7 +17,7 @@ The answers to the assignment questions are written in the notebook, next to the
 
 Results of all the algorithms on `map09` (the UI of the game is in Persian):
 
-![Results on map09](results_map09.png)
+![Results on map09](images/results_map09.png)
 
 ## How to run
 
