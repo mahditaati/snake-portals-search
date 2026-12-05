@@ -35,3 +35,7 @@ where you can choose a map, an algorithm and a heuristic and watch the snake fol
 - `game.py`: game engine (provided by the course)
 - `index.html`: game UI (provided by the course)
 - `maps/`: test maps
+
+## License
+
+MIT, see `LICENSE`. It covers my code only, not the course files `game.py`, `index.html` and `maps/`.
